@@ -1,0 +1,59 @@
+body {
+  background-color: skyblue;
+  font-family: "JetBrains Mono",monospace;
+
+}
+
+.rain {
+  height: 100vh;
+  background-image: url('./assets/rain.jpg') ;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+
+.sunny {
+  height: 100vh;
+  background-image: url('./assets/sunny.jpg') ;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
+}
+
+.snow {
+  height: 100vh;
+  background-image: url('./assets/snow.jpg') ;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
+}
+
+.stormy {
+  height: 100vh;
+  background-image: url('./assets/stormy.jpg') ;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
+}
+
+.cloudy {
+  height: 100vh;
+  background-image: url('./assets/cloudy.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
+}
+
+
+#container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: rgba(255,255,255,0.5);
+  border-radius: 10px;
+  border: 1px solid black;
+  padding:20px
+}
